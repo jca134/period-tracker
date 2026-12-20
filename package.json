@@ -1,0 +1,11 @@
+{
+  "name": "period-tracker-pro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.mjs",
+    "migrate": "wrangler d1 migrations apply period-tracker-pro --remote"
+  }
+}

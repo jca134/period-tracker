@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Period Tracker</title>
+  <meta name="description" content="A private period and cycle tracker. Your data is encrypted on your device.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf8f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17121a" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Period Tracker">
+  <link rel="apple-touch-icon" href="/period-tracker/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="/period-tracker/icons/icon-192.png">
+  <link rel="manifest" href="/period-tracker/manifest.webmanifest">
+  <link rel="stylesheet" href="/period-tracker/styles.css">
+  <script type="module" src="/period-tracker/app.js"></script>
+</head>
+<body>
+  <nav class="site-banner" aria-label="Jaden Aguilon's site" style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 16px;background:#ff8fab;color:#000;border-bottom:2px solid #000;font:700 14px/1.2 system-ui,-apple-system,'Segoe UI',sans-serif;position:relative;z-index:50"><a href="/" style="color:#000;text-decoration:none">&larr; jadenaguilon.com</a><a href="/projects/" style="color:#000;text-decoration:underline">All projects</a></nav>
+  <div id="app" class="app">
+    <div class="loading" id="loading"><div class="spinner"></div></div>
+  </div>
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+  <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

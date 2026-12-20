@@ -1,0 +1,28 @@
+name = "period-tracker-pro"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# No routes: the main site forwards /period-tracker to this Worker through a service binding.
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "period-tracker-pro"
+database_id = "YOUR_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Every 15 minutes, send reminders that are due.
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+SITE_URL = "http://localhost:8799"
+VAPID_PUBLIC_KEY = ""
+TURNSTILE_SITE_KEY = ""
+
+# Secrets (wrangler secret put NAME):
+#   SESSION_SECRET     random string that signs login cookies
+#   VAPID_PRIVATE_JWK  private key for push notifications (JSON)
+#   TURNSTILE_SECRET   optional, enables the human check on sign-up
